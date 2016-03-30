@@ -10,9 +10,22 @@ Jack The Janitor is a puzzle game where the player controls Jack, a school's jan
 Jack The Janitor -> [link repository original GITHUB](https://github.com/fgagamedev/jtj)  
 Engine IJE -> [link repository original GITHUB](https://github.com/fgagamedev/IJE)
 
+<a name="summary2"></a>
+<a name="summary3"></a>
+<a name="summary4"></a>
+<a name="summary5"></a>
+<a name="summary6"></a>
 ## DEFAULT STYLE PROGRAMMING
+### SUMARY
+* [Indentation and Spacing](#head2)
+* [Comments](#head3)
+* [Attributes](#head4)
+* [Class](#head5)
+* [Metods / Functions](#head6)
 
-### INDENTATION and SPACING
+<a name="head2"></a>
+### INDENTATION and SPACING:
+###### [Summary](#summary2)
 
 * The indentation will have 4 blank spaces or a "tab" of 4 spaces.  
 * Before and after matematic operators ('+', '-', '*', '/', '%'), logics ('&&', '||', '==', '!=', '<=', '>=', '>', '<') and assignments ('=') is obligatory the use of 1 blank space.  
@@ -42,7 +55,9 @@ void SDLUtil::ApplySurface(int x, int y, SDL_Surface *source, SDL_Surface *desti
 }  
 ```
 
-### COMMENTS
+<a name="head3"></a>
+### COMMENTS:
+###### [Summary](#summary3)
 
 * All comments, without exception, will have '//' in the beginning of the line and 1 clear space before the text.  
 * On metods and functions, need exist a sequence of comments with informacion about function before declaration of that.  
@@ -77,7 +92,9 @@ void ClearPlayingSounds() {
 }
 ```
 
-### ATTRIBUTES
+<a name="head4"></a>
+### ATTRIBUTES:
+###### [Summary](#summary4)
 
 * The name of the attributes will be using default camelCase and the first letter is lower  
 * The name of constants or "define", will composed with upper case and will be _____ by "_" between words.  
@@ -104,7 +121,10 @@ loadedImage = IMG_Load(filename.c_str());
 static const int SCORE_X_OFFSET = 506;
 ```
 
-### CLASS
+<a name="head5"></a>
+### CLASS:
+###### [Summary](#summary5)
+
 * Have 2 types, headers (.h) e as ... (.cpp)  
 Existem 2 tipos, headers (.h) e as ... (.cpp)  
 * The files will have the same name of classes to ______ the includes and indentification.  
@@ -126,7 +146,10 @@ class OptionsScreen : public GameObject {
 }
 ```
 
-### METODS / FUNCTION
+<a name="head6"></a>
+### METODS / FUNCTION:
+###### [Summary](#summary6)
+
 * The name of the metods will be using defalut CamelCase and the first letter is upper for constructors and destructors, and default cameCase with first letter lower for others metods and functions.  
 
 **Example:**  
