@@ -139,7 +139,7 @@ class OptionsScreen : public GameObject {
 ```
 
 <a name="head6"></a>
-### METODS / FUNCTION:
+### METHODS / FUNCTION:
 ###### [Summary](#summary6)
 
 * The name of the methods will be using defalut CamelCase and the first letter is upper for constructors and destructors, and default camelCase with first letter lower for others methods and functions.  
