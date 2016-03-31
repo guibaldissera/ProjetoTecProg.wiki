@@ -17,14 +17,14 @@ Engine IJE -> [link repository original GITHUB](https://github.com/fgagamedev/IJ
 <a name="summary6"></a>
 ## DEFAULT STYLE PROGRAMMING
 ### SUMARY
-* [Indentation and Spacing](#head2)
-* [Comments](#head3)
-* [Attributes](#head4)
-* [Class](#head5)
-* [Methods / Functions](#head6)
+1. [Indentation and Spacing](#head2)
+2. [Comments](#head3)
+3. [Attributes](#head4)
+4. [Class](#head5)
+5. [Methods / Functions](#head6)
 
 <a name="head2"></a>
-### INDENTATION and SPACING:
+### 1. INDENTATION and SPACING:
 ###### [Summary](#summary2)
 
 * The indentation will have 4 blank spaces or a "tab" of 4 spaces.  
@@ -56,7 +56,7 @@ void SDLUtil::ApplySurface(int x, int y, SDL_Surface *source, SDL_Surface *desti
 ```
 
 <a name="head3"></a>
-### COMMENTS:
+### 2. COMMENTS:
 ###### [Summary](#summary3)
 
 * All comments, without exception, will have '//' in the beginning of line and 1 clear space before the text.  
@@ -93,7 +93,7 @@ void ClearPlayingSounds() {
 ```
 
 <a name="head4"></a>
-### ATTRIBUTES:
+### 3. ATTRIBUTES:
 ###### [Summary](#summary4)
 
 * The name of the attributes will be using default camelCase and the first letter is lower  
@@ -118,7 +118,7 @@ static const int SCORE_X_OFFSET = 506;
 ```
 
 <a name="head5"></a>
-### CLASS:
+### 4. CLASS:
 ###### [Summary](#summary5)
 
 * There 2 types, headers (.h) e as ... (.cpp)  
@@ -139,7 +139,7 @@ class OptionsScreen : public GameObject {
 ```
 
 <a name="head6"></a>
-### METHODS / FUNCTION:
+### 5. METHODS / FUNCTION:
 ###### [Summary](#summary6)
 
 * The name of the methods will be using defalut CamelCase and the first letter is upper for constructors and destructors, and default camelCase with first letter lower for others methods and functions.  
