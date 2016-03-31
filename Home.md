@@ -28,11 +28,11 @@ Engine IJE -> [link repository original GITHUB](https://github.com/fgagamedev/IJ
 ###### [Summary](#summary2)
 
 * The indentation will have 4 blank spaces or a "tab" of 4 spaces.  
-* Before and after mathematic operators ('+', '-', '*', '/', '%'), logics ('&&', '||', '==', '!=', '<=', '>=', '>', '<') and assignments ('=') is obligatory the use of 1 blank space.  
-* In operators of assignment '++' and '--', not need a blank space between the attribute and the operator.  
-* Before '{' and after '}' are obligatory a addiction of 1 space.  
-* After openned '(' and before closed ')', not need a blank space.  
-* After the name of a method, the '()' are obligatory and not need have a separation between the name and '('.  
+* Before and after mathematic operators (`+, -, *, /, %`), logics (`&&, ||, ==, !=, <=, >=, >, <`) and assignments (`=`) is obligatory to use 1 blank space.  
+* In operators of assignment `++` and `--`, not need a blank space between the attribute and the operator.  
+* Before `{` and after `}` are obligatory a addiction of 1 space.  
+* After openned `(` and before closed `)`, not need a blank space.  
+* After the name of a method, the `()` are obligatory and not need have a separation between the name and `(`.  
 * After `if`, `for`, `while` are obligatory the inclusion of 1 blank space.  
 
 **Example:**  
@@ -59,7 +59,7 @@ void SDLUtil::ApplySurface(int x, int y, SDL_Surface *source, SDL_Surface *desti
 ### 2. COMMENTS:
 ###### [Summary](#summary3)
 
-* All comments, without exception, will have '//' in the beginning of line and 1 clear space before the text.  
+* All comments, without exception, will have `//` in the beginning of line and 1 clear space before the text.  
 * On methods and functions, need exist a sequence of comments with informacion about function, before declaration of that.  
 
 **Example:**  
@@ -97,8 +97,8 @@ void ClearPlayingSounds() {
 ###### [Summary](#summary4)
 
 * The name of the attributes will be using default camelCase and the first letter is lower  
-* The name of constants or "define", will composed with all letters in upper case and will be separeted by "_" between words.   
-* The simbol '*' use for pointer, is obligatory and will be together with the name of attributes without blank spaces.  
+* The name of constants or "define", will composed with all letters in upper case and will be separeted by `_` between words.   
+* The simbol `*` use for pointer, is obligatory and will be together with the name of attributes without blank spaces.  
 * If necessary the inicialization of attributes, are allowed the inicialization with creation of attribute.  
 * The atribution of attribute by values, will not be done in the creation of the same.    
 
@@ -124,7 +124,7 @@ static const int SCORE_X_OFFSET = 506;
 * There 2 types, headers (.h) e as ... (.cpp)  
 * The files will have the same name of classes to facilitate the includes and indentification.   
 * The nomination of the classes will be done by a default CamelCase with the first upper letter.  
-* The utilization of ':' will be done with blank space in both sides of ':'.   
+* The utilization of `:` will be done with blank space in both sides of `:`.   
 	
 **Example:**  
 ```c++
