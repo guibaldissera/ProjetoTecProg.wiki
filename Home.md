@@ -28,9 +28,9 @@ Engine IJE -> [link repository original GITHUB](https://github.com/fgagamedev/IJ
 ###### [Summary](#summary2)
 
 * The indentation will have 4 blank spaces or a "tab" of 4 spaces.  
-* Before and after matematic operators ('+', '-', '*', '/', '%'), logics ('&&', '||', '==', '!=', '<=', '>=', '>', '<') and assignments ('=') is obligatory the use of 1 blank space.  
+* Before and after mathematic operators ('+', '-', '*', '/', '%'), logics ('&&', '||', '==', '!=', '<=', '>=', '>', '<') and assignments ('=') is obligatory the use of 1 blank space.  
 * In operators of assignment '++' and '--', not need a blank space between the attribute and the operator.  
-* Before '{' and after '}' are obligatory a adiction of 1 space.  
+* Before '{' and after '}' are obligatory a addiction of 1 space.  
 * After openned '(' and before closed ')', not need a blank space.  
 * After the name of a method, the '()' are obligatory and not need have a separation between the name and '('.  
 * After `if`, `for`, `while` are obligatory the inclusion of 1 blank space.  
